@@ -1,0 +1,20 @@
+#include <iostream>
+#include <ctime>
+using namespace std;
+
+int main() {
+    time_t now = time(0);
+
+    tm *ltm = localtime(&now);
+
+    cout << "Current date and time is "
+    << 1900 + ltm->tm_year << "-"
+    << 1 + ltm->tm_mon   << "-"
+    << ltm->tm_mday << "-"
+    << ltm->tm_hour << ":"
+    << ltm->tm_min << ":"
+    << ltm->tm_sec << endl;
+    cout << endl << endl;
+
+    return 0;
+}
